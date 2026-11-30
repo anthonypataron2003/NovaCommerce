@@ -1,0 +1,11 @@
+flowchart TD
+ A[Desarrolladores] --> B[GitHub]
+ B --> C[npm ci y build]
+ C --> D[Pruebas ambas variantes]
+ D --> E{Éxito}
+ E -->|No| F[Corregir]
+ F --> B
+ E -->|Sí| G[Artefacto ZIP]
+ G --> H{Push a main}
+ H -->|Sí| I[Deploy hook Render]
+ H -->|No| J[Fin CI]

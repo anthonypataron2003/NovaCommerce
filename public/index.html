@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111c36">
+    <meta name="description" content="Descubre una mejor forma de comprar en NovaCommerce.">
+    <title>NovaCommerce | Compra con confianza</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="/" aria-label="NovaCommerce, inicio">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none">
+              <path d="M16 2.5 19.8 12.2 29.5 16l-9.7 3.8L16 29.5l-3.8-9.7L2.5 16l9.7-3.8L16 2.5Z" fill="currentColor"/>
+              <circle cx="25.5" cy="6.5" r="2" fill="currentColor"/>
+            </svg>
+          </span>
+          <span class="brand-name">Nova<span>Commerce</span></span>
+          <span id="variant" class="variant-badge"></span>
+        </a>
+        <nav id="nav" class="main-nav" aria-label="Navegación principal"></nav>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <span class="eyebrow hero-eyebrow"><span class="eyebrow-dot"></span> COMERCIO DIGITAL · ECUADOR</span>
+          <h1 id="hero-title">Lo que buscas,<br><span>más cerca.</span></h1>
+          <p>Encuentra tus favoritos y disfruta una experiencia de compra simple, segura y hecha para ti.</p>
+          <a class="hero-link" href="#view">Descubre la tienda <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <span class="visual-orbit orbit-one"></span>
+          <span class="visual-orbit orbit-two"></span>
+          <div class="hero-product-card">
+            <div class="hero-product-art">
+              <img src="/images/depositphotos_75850155-stock-illustration-online-store-logo-design-vector.jpg" alt="" fetchpriority="high">
+            </div>
+            <div class="hero-product-caption">
+              <span class="caption-icon">✦</span>
+              <span><strong>Todo para tu tienda,</strong><br>en un solo lugar</span>
+            </div>
+          </div>
+          <span class="hero-sparkle sparkle-one">✦</span>
+          <span class="hero-sparkle sparkle-two">✧</span>
+        </div>
+        <div class="hero-footnote"><span>01</span> BUENAS COMPRAS, MEJOR EXPERIENCIA</div>
+      </section>
+
+      <div id="notice" class="notice" role="status" aria-live="polite"></div>
+      <section id="view" aria-live="polite"></section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="/">✦ NovaCommerce</a>
+      <span>Hecho para descubrir algo nuevo.</span>
+      <span class="footer-note">Proyecto académico · Pagos simulados</span>
+    </footer>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
